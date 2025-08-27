@@ -1,0 +1,9 @@
+@rootURL = http://localhost:5183
+
+###
+GET {{rootURL}}/user/name
+Accept: application/json
+
+###
+GET {{rootURL}}/auth/login
+Accept: application/json
